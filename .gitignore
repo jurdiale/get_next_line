@@ -1,0 +1,15 @@
+# Compilados
+*.o
+*.a
+
+# Binario
+get_next_line
+
+# Basura de editores
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Valgrind
+vgcore.*
